@@ -1,5 +1,3 @@
-# CLI
-
 Binary:
 - `naviserver-cli`
 
@@ -8,7 +6,7 @@ Global flag:
 
 If you run `naviserver-cli` without subcommands, it opens the interactive server dashboard (TUI).
 
-## Server commands
+# Server commands
 
 ```bash
 naviserver-cli server
@@ -17,7 +15,7 @@ naviserver-cli server stop <id>
 naviserver-cli server delete <id>
 ```
 
-## Backup commands
+# Backup commands
 
 ```bash
 naviserver-cli backup
@@ -43,7 +41,7 @@ Restore defaults:
 - `--loader vanilla`
 - `--ram 2048`
 
-## Misc commands
+# Misc commands
 
 ```bash
 naviserver-cli ports get
