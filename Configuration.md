@@ -1,5 +1,3 @@
-# Configuration
-
 NaviServer stores configuration in the user config directory under:
 - `naviserver` (normal mode)
 - `naviserver-dev` (when `NAVISERVER_DEV=true` or `1`)
