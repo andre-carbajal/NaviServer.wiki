@@ -4,11 +4,11 @@ This section centralizes documentation to install, configure, and operate NaviSe
 
 # Quick navigation
 
-- [Installation](./installation.md)
-- [Configuration](./configuration.md)
-- [CLI](./cli.md)
-- [TUI](./tui.md)
-- [Migration from 1.x.x](./migration-from-1x.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [CLI](CLI)
+- [TUI](TUI)
+- [Migration from 1.x.x](Migration-from-1.x.x)
 
 # Recommended starting path
 
