@@ -1,6 +1,6 @@
 NaviServer includes multiple Bubble Tea based TUI screens.
 
-## Server dashboard (`naviserver-cli` or `naviserver-cli server`)
+# Server dashboard (`naviserver-cli` or `naviserver-cli server`)
 
 Primary keys:
 - `/`: filter servers
@@ -13,7 +13,7 @@ Primary keys:
 
 The dashboard refreshes automatically and shows per-server stats (CPU, RAM, disk).
 
-## Logs screen
+# Logs screen
 
 Opened from the dashboard using `Enter`.
 
@@ -22,7 +22,7 @@ Primary keys:
 - `Ctrl+C`: quit
 - `Enter`: send command from the console input
 
-## Backup dashboard (`naviserver-cli backup`)
+# Backup dashboard (`naviserver-cli backup`)
 
 Keys in list mode:
 - `/`: filter backups
