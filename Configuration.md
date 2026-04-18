@@ -6,7 +6,7 @@ Key files:
 - `config.json`
 - `.naviserver_secret` (auto-generated unless overridden via environment variable)
 
-## `config.json` defaults
+# `config.json` defaults
 
 ```json
 {
@@ -24,7 +24,7 @@ Key files:
 
 If `NAVISERVER_DEV=true` or `1`, default API port becomes `23009`.
 
-## Environment variables
+# Environment variables
 
 - `NAVISERVER_DEV`: enables dev mode (`true`/`1`).
 - `NAVISERVER_SECRET_KEY`: overrides generated secret.
