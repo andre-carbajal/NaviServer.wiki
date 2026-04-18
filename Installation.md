@@ -1,5 +1,3 @@
-# Installation
-
 ## Option 1: install from latest release (Linux/macOS)
 
 ```bash
