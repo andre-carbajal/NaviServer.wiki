@@ -1,4 +1,4 @@
-## Option 1: install from latest release (Linux/macOS)
+# Option 1: install from latest release (Linux/macOS)
 
 ```bash
 ./install.sh
@@ -16,7 +16,7 @@ The script:
   - Linux: `systemd` service `naviserver`
   - macOS: `launchd` agent `com.naviserver.server`
 
-## Option 2: build from source
+# Option 2: build from source
 
 ```bash
 ./build.sh
@@ -29,7 +29,7 @@ go build ./cmd/server
 go build ./cmd/cli
 ```
 
-## Uninstall (Linux/macOS)
+# Uninstall (Linux/macOS)
 
 ```bash
 ./uninstall.sh
@@ -39,7 +39,7 @@ Useful flags:
 - `--keep-data` or `-k`: preserve the data directory.
 - `--yes` or `-y`: run non-interactively.
 
-## Upgrade from NaviServer 1.x.x (legacy `naviger` data)
+# Upgrade from NaviServer 1.x.x (legacy `naviger` data)
 
 If you are coming from 1.x.x data/layout (`naviger`), run migration before first start of the new version.
 
